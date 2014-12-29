@@ -17,6 +17,7 @@ All the information added will contain at least:
 
 + Mapa Digital de México, INEGI 2014, Available at: <http://gaia.inegi.org.mx/mdm6/>
 + Modelo de datos CIM, 2013, Available at: <https://earthsystemcog.org/projects/es-doc-models/cim>
++ ¿Qué es un SIG?, Department of Sustainable Development (DSD), Available at: <https://www.oas.org/dsd/publications/Unit/oea65s/ch10.htm#1>
 
 ### TT1 & TT2
 
