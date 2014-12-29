@@ -1,4 +1,3 @@
-# Welcome to the Ambienta2MX wiki!
 ## Related Documents
 
 All documents used for research purposes will appear here. According to protocol document hosted at Google Docs and other documents that are not listed rigth there.
