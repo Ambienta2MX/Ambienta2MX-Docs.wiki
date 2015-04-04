@@ -20,7 +20,7 @@ All the information added will contain at least:
 
 ### Resources
 
-+ http://forecast.io/
++ https://developer.forecast.io/
 + http://www.nws.noaa.gov/mdl/lamp/index.shtml
 
 ### TT1 & TT2
