@@ -22,6 +22,10 @@ All the information added will contain at least:
 
 + https://developer.forecast.io/
 + http://www.nws.noaa.gov/mdl/lamp/index.shtml
++ https://developer.yahoo.com/weather/
++ http://smn.cna.gob.mx/index.php
++ http://geojson.org/geojson-spec.html
+
 
 ### TT1 & TT2
 
