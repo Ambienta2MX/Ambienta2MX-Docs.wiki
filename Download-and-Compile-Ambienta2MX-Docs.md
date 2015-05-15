@@ -45,10 +45,10 @@ Compile the latex. Inside the project there's a **make** file, so you just need 
 ### Step 4.1 Compile
 
 ```bash
-make all
+make
 ```
 ### Step 4.2 Clean
 
 ```bash
-make all
+make clean
 ```
